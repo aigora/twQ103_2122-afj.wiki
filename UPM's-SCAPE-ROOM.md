@@ -12,4 +12,37 @@ A partir de las estructuras comenzamos a desarrollar varias funciones. La primer
 
 ![Funciones](https://user-images.githubusercontent.com/60856311/170732353-deb91190-ed76-4619-9adf-27d025f63afd.jpg)
 
+Tras dichas funciones, comenzamos declarando las variables, respuestas a pedir... que van a ser empleadas a continuación en el int main.
+
+![Int main](https://user-images.githubusercontent.com/60856311/170737496-ba2fb67b-5849-4e0d-9572-cc1bf2410a76.jpg)
+
+Para que este int main funcione, es necesario explicar previamente la función menú, empleada para desarrollar el mismo a partir de 3 opciones concretas.
+
+ ![Menú](https://user-images.githubusercontent.com/60856311/170739036-5a4495fd-b64f-4502-b6dd-1d0623bf4aea.jpg)
+
+Para emplear dichas opciones, emplearemos el siguiente método:
+
+![Opciones](https://user-images.githubusercontent.com/60856311/170739666-e870b9e0-fc95-433d-8f4c-4499f91a9a75.jpg)
+
+En la primera opción, tendrá lugar el fichero, el cual considerará como 'nulo' en caso de que la condición inicial sea igual a cero, regresando al inicio del programa. En caso de que dicho valor sea de 1, entrará en valor la función aleatorio(la cual permitirá que aparezcan salas de forma aleatoria al realizar el juego desde  la sala 1 a la 41). Esta función aleatoria es la siguiente:
+
+![Aleatorio](https://user-images.githubusercontent.com/60856311/170740582-ff3eb1ae-c726-4352-a2f9-6b2a225eaab5.jpg)
+
+Finalmente, una vez desarrollada la aleatoriedad de las salas, cabe mencionar la posibilidad de encontrarnos antes dos tipos de salas, las cuales son las siguientes:
+
+1- Salas de elección/opción:
+
+![Elección](https://user-images.githubusercontent.com/60856311/170741157-9faf4f76-7240-465e-a342-cc4049e3a0b6.jpg)
+
+2- Salas de respuesta:
+
+![Respuesta](https://user-images.githubusercontent.com/60856311/170741352-459ae45c-1b7a-4f82-8914-466340ffb868.jpg)
+
+De esta forma habremos acabado el programa una vez se han dejado hechas las 41 salas a jugar para este juego.
+
+                                        
+
+
+
+
 
