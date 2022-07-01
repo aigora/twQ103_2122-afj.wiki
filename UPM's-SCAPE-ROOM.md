@@ -4,6 +4,10 @@ Para  comenzar, establecidos los include necesarios para poder desarrollar el pr
 
 ![include ](https://user-images.githubusercontent.com/60856311/170730996-a992f340-2c3d-4225-8fb8-e9aa72e9a87d.jpg)
 
+En relación al vector de estructuras, desarrollo el mismo de la forma:
+
+![Cap struct valores](https://user-images.githubusercontent.com/60856311/176920060-5ae9f652-7a77-42ce-b575-ba28e6f7116b.jpg)
+
 Para continuar, decidimos desarrollar dos estructuras que nos permitan por un lado emplear el nombre y apellidos del usuario, y por otro, los contadores y la aleatoriedad de la partida.
 
 ![Estructuras](https://user-images.githubusercontent.com/60856311/170731665-3d6d8e3b-d1a3-409c-a885-8d0642f41c58.jpg)
@@ -15,6 +19,10 @@ A partir de las estructuras comenzamos a desarrollar varias funciones. La primer
 Tras dichas funciones, comenzamos declarando las variables, respuestas a pedir... que van a ser empleadas a continuación en el int main.
 
 ![Int main](https://user-images.githubusercontent.com/60856311/170737496-ba2fb67b-5849-4e0d-9572-cc1bf2410a76.jpg)
+
+En relación al vector de estructuras, se desarrolla en base a dos bucles y imprimiendo el mismo:
+
+![Cap  expectativa](https://user-images.githubusercontent.com/60856311/176920669-00de8d59-7f65-455b-a66a-52b674136029.jpg)
 
 Para que este int main funcione, es necesario explicar previamente la función menú, empleada para desarrollar el mismo a partir de 3 opciones concretas.
 
